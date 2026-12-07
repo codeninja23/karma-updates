@@ -1,12 +1,12 @@
 {
-  "version": "1.48.0",
+  "version": "1.48.1",
   "downloads": {
-    "darwin-arm64": "https://github.com/codeninja23/karma-updates/releases/download/v1.48.0/Karma.dmg",
-    "darwin-x64": "https://github.com/codeninja23/karma-updates/releases/download/v1.48.0/Karma-Intel.dmg",
-    "darwin": "https://github.com/codeninja23/karma-updates/releases/download/v1.48.0/Karma.dmg",
-    "win32": "https://github.com/codeninja23/karma-updates/releases/download/v1.48.0/Karma-Setup.exe"
+    "darwin-arm64": "https://github.com/codeninja23/karma-updates/releases/download/v1.48.1/Karma.dmg",
+    "darwin-x64": "https://github.com/codeninja23/karma-updates/releases/download/v1.48.1/Karma-Intel.dmg",
+    "darwin": "https://github.com/codeninja23/karma-updates/releases/download/v1.48.1/Karma.dmg",
+    "win32": "https://github.com/codeninja23/karma-updates/releases/download/v1.48.1/Karma-Setup.exe"
   },
-  "downloadUrl": "https://github.com/codeninja23/karma-updates/releases/download/v1.48.0/Karma.dmg",
-  "publishedAt": "2026-12-04T00:07:38Z",
-  "notes": "Update to 1.48.0."
+  "downloadUrl": "https://github.com/codeninja23/karma-updates/releases/download/v1.48.1/Karma.dmg",
+  "publishedAt": "2026-12-07T21:17:51Z",
+  "notes": "Update to 1.48.1."
 }
